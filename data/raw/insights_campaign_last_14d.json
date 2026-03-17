@@ -1,0 +1,43 @@
+{
+  "data": [
+    {
+      "campaign_id": "120236128338890707",
+      "campaign_name": "[V4]-[TESTE]-[VENDAS]-04/11",
+      "impressions": "70617",
+      "reach": "21991",
+      "frequency": "3.211177",
+      "clicks": "1493",
+      "unique_clicks": "1119",
+      "ctr": "2.114222",
+      "unique_ctr": "5.088445",
+      "cpc": "0.578754",
+      "cpm": "12.236147",
+      "cpp": "39.292438",
+      "spend": "864.08",
+      "actions": [{"action_type": "purchase","value": "36"},{"action_type": "add_to_cart","value": "206"},{"action_type": "initiate_checkout","value": "64"},{"action_type": "link_click","value": "742"},{"action_type": "video_view","value": "9681"},{"action_type": "page_engagement","value": "10820"}],
+      "action_values": [{"action_type": "purchase","value": "3068.21"}],
+      "outbound_clicks": [{"action_type": "outbound_click","value": "741"}],
+      "date_start": "2026-03-03",
+      "date_stop": "2026-03-16"
+    },
+    {
+      "campaign_id": "120236556129020707",
+      "campaign_name": "[V4]-TOPO-CONHECIMENTO-DE-MARCA-12/11",
+      "impressions": "19217",
+      "reach": "8057",
+      "frequency": "2.385131",
+      "clicks": "151",
+      "unique_clicks": "140",
+      "ctr": "0.785763",
+      "unique_ctr": "1.737619",
+      "cpc": "1.848079",
+      "cpm": "14.521517",
+      "cpp": "34.63572",
+      "spend": "279.06",
+      "actions": [{"action_type": "link_click","value": "59"},{"action_type": "video_view","value": "14448"},{"action_type": "page_engagement","value": "14554"}],
+      "outbound_clicks": [{"action_type": "outbound_click","value": "59"}],
+      "date_start": "2026-03-03",
+      "date_stop": "2026-03-16"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "campaign_id": "120236128338890707",
+      "campaign_name": "[V4]-[TESTE]-[VENDAS]-04/11",
+      "impressions": "119",
+      "reach": "78",
+      "frequency": "1.525641",
+      "clicks": "0",
+      "unique_clicks": "0",
+      "ctr": "0",
+      "cpm": "13.529412",
+      "cpp": "20.641026",
+      "spend": "1.61",
+      "actions": [{"action_type": "video_view","value": "13"},{"action_type": "page_engagement","value": "14"}],
+      "date_start": "2026-03-17",
+      "date_stop": "2026-03-17"
+    },
+    {
+      "campaign_id": "120236556129020707",
+      "campaign_name": "[V4]-TOPO-CONHECIMENTO-DE-MARCA-12/11",
+      "impressions": "343",
+      "reach": "204",
+      "frequency": "1.681373",
+      "clicks": "2",
+      "unique_clicks": "2",
+      "ctr": "0.58309",
+      "unique_ctr": "0.980392",
+      "cpc": "2.705",
+      "cpm": "15.772595",
+      "cpp": "26.519608",
+      "spend": "5.41",
+      "actions": [{"action_type": "link_click","value": "2"},{"action_type": "video_view","value": "250"},{"action_type": "page_engagement","value": "252"}],
+      "outbound_clicks": [{"action_type": "outbound_click","value": "2"}],
+      "date_start": "2026-03-17",
+      "date_stop": "2026-03-17"
+    }
+  ]
+}

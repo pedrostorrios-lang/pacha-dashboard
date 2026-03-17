@@ -1,0 +1,202 @@
+{
+  "data": [
+    {
+      "id": "120238053669660707",
+      "name": "AD 01 -",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120238053669670707",
+      "campaign_id": "120236556129020707",
+      "creative": {
+        "id": "1154048786403363",
+        "title": "Um refúgio no meio da cidade. Vem conhecer",
+        "body": "Quem passa na frente sente o cheiro e entende: aqui o tempo corre diferente. A Pacha Mama é um respiro no meio da cidade — um lugar onde o pão ainda nasce do tempo e do cuidado.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/580687828_772065752520904_6579174159760730652_n.jpg?_nc_cat=111&ccb=1-7&_nc_eui2=AeF6EODZHZ7mOVD8xtf4qDP55R9WkShLIDblH1aRKEsgNh3QH1IFslg6NhAODBe_XBM&_nc_ohc=lg9RBGe73gUQ7kNvwEYgECh&_nc_oc=AdlD8fgEni5nlVYGZKjVff8xf42q2Z7lklqCjT-t6PnKIXHTnBVq0YaP3JSOx3ZIfJo&_nc_zt=23&_nc_ht=scontent.frec5-1.fna&edm=APG_qckEAAAA&oh=00_AfxevG-_hXJFyFFmSNzSGWoZVEb72Gw_Udi6v9j9FiKXKg&oe=69BF319D"
+      }
+    },
+    {
+      "id": "120238053669650707",
+      "name": "AD 02",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120238053669670707",
+      "campaign_id": "120236556129020707",
+      "creative": {
+        "id": "1097788135648542",
+        "body": "Nosso pão italiano recheado de parmesão e gorgonzola é o sucesso da padoca! Crocante por fora, cremoso por dentro.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/596817450_882186084319549_6646840974121517544_n.jpg?_nc_cat=102&ccb=1-7&oh=00_AfxJdPMbLB7wWiEGnIPDX0Sg7s1Krs7hMkaAPg4rDDRefA&oe=69BF26D0"
+      }
+    },
+    {
+      "id": "120236564143640707",
+      "name": "AD 02",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236556129030707",
+      "campaign_id": "120236556129020707",
+      "creative": {
+        "id": "2355411514908201",
+        "body": "Nosso pão italiano recheado de parmesão e gorgonzola é o sucesso da padoca!",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/582099543_1120353916837043_9048121889736599518_n.jpg?_nc_cat=102&ccb=1-7&oh=00_Afwmm0L6DXe6FW90SrtOAJam8ORLiLIT7C8IlNhIyUVJ8A&oe=69BF396B"
+      }
+    },
+    {
+      "id": "120236556129010707",
+      "name": "AD 01 -",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236556129030707",
+      "campaign_id": "120236556129020707",
+      "creative": {
+        "id": "1154048786403363",
+        "title": "Um refúgio no meio da cidade. Vem conhecer",
+        "body": "Quem passa na frente sente o cheiro e entende: aqui o tempo corre diferente.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/580687828_772065752520904_6579174159760730652_n.jpg?_nc_cat=111&ccb=1-7&oh=00_Afy7KGXSRvtVZ3-VEegwBtoCpltE7sGwUfbM3OPHZ_1AAg&oe=69BF319D"
+      }
+    },
+    {
+      "id": "120239782818340707",
+      "name": "AD 06 - 30/01",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236564214570707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "26031177719855969",
+        "title": "Pacha Mama Padaria Artesanal",
+        "body": "O verão pede comida leve, saborosa e feita com cuidado. Nosso cardápio de verão foi pensado pra quem quer comer bem, sem excesso, com ingredientes de verdade e fermentação natural.",
+        "thumbnail_url": "https://external.frec5-1.fna.fbcdn.net/emg1/v/t13/13215699301343502137?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJBv0dOhP6To_qWzCAdpHLFOz5GhUjTwQrN4MwZqn_8wzD-o14NJRUKlCRClT26uSdn4xA-8m0cO4DiO_4LXcn8p2c51sefa3c11_BDXHoJNfHzviWY1MYNXGRLpamXVoH8KNkYVrNwnUaJVtKfXfdh&fb_obo=1"
+      }
+    },
+    {
+      "id": "120236564214600707",
+      "name": "AD 02",
+      "status": "PAUSED",
+      "effective_status": "PAUSED",
+      "adset_id": "120236564214570707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "25760320956988366",
+        "body": "Você merece um café com calma. Peça no site e receba em casa — o seu café da manhã pode começar agora.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/611193204_2636457580047415_68107747549950542_n.jpg?_nc_cat=100&ccb=1-7&oh=00_AfwqqvbssEXInRLH6rLbYrZZgpsCOdzxneuPcJkP0mKtlA&oe=69BF22E3"
+      }
+    },
+    {
+      "id": "120239424085700707",
+      "name": "AD 05 - novo criatico 21/01",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236564214570707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "763393256242524",
+        "body": "Pizza de verdade em 15 minutos. Massa de fermentação natural da pacha mama, pesto artesanal da padoca e mussarela de búfala.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/620501795_4557125351195386_8928864373617765583_n.jpg?_nc_cat=101&ccb=1-7&oh=00_AfzE4htnfjP0MqVRamVkoDf8SoienGdNEGLoG8JykxX78A&oe=69BF2F74"
+      }
+    },
+    {
+      "id": "120236564214580707",
+      "name": "AD 03",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236564214570707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "4143639679280502",
+        "body": "Crocância por fora, muitoooooooo recheio por dentro! Nosso pão italiano artesanal recheado com parmesão, gorgonzola e molho bechamel.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/612064130_1420680772941861_548435025950629514_n.jpg?_nc_cat=102&ccb=1-7&oh=00_AfwYkPyjYwCnyEho821vuhEGrChbxvmndI-aPI3LxNUhpA&oe=69BF1714"
+      }
+    },
+    {
+      "id": "120236564214590707",
+      "name": "AD 01",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236564214570707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "770884952687832",
+        "body": "A gente ama aquele docinho pós-almoço. E aqui na vitrine da Pacha Mama tem várias opções pra quem também ama dar uma pausa doce no dia!",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/615696164_839154752454901_8872370258189962356_n.jpg?_nc_cat=100&ccb=1-7&oh=00_AfyEJwXG_pgG8d2cu_y0nB2IvWwZ1qOaJEZyCj1J3FeRHQ&oe=69BF375E"
+      }
+    },
+    {
+      "id": "120236564214560707",
+      "name": "AD 04",
+      "status": "PAUSED",
+      "effective_status": "PAUSED",
+      "adset_id": "120236564214570707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "1800926603941677",
+        "body": "Prepare essa delícia em casa: Pão artesanal, Molho de tomate rústico, Mussarela de búfala, Presunto parma, Molho pesto fresquinho.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/610532405_1576232940235411_8972017709864954836_n.jpg?_nc_cat=103&ccb=1-7&oh=00_AfzyvdRjAZB0rfNSLKpocc6dVsbFGo9z1LVlWak4YIydrgg&oe=69BF23AD"
+      }
+    },
+    {
+      "id": "120236129015620707",
+      "name": "AD 03",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236128338900707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "1186515303341719",
+        "body": "Crocância por fora, muitoooooooo recheio por dentro! Nosso pão italiano artesanal recheado com parmesão, gorgonzola e molho bechamel.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/577558782_1604446614263553_9047739996984114591_n.jpg?_nc_cat=101&ccb=1-7&oh=00_AfyVvk7LdPYUACu9b3Bbkbo0MNIalP1o9JAzipw68iM2Sw&oe=69BF3A9B"
+      }
+    },
+    {
+      "id": "120239423951740707",
+      "name": "AD 05 - novo criatico 21/01",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236128338900707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "763393256242524",
+        "body": "Pizza de verdade em 15 minutos. Massa de fermentação natural da pacha mama, pesto artesanal da padoca e mussarela de búfala.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/620501795_4557125351195386_8928864373617765583_n.jpg?_nc_cat=101&ccb=1-7&oh=00_AfwTaDj6iWmIbtfL0-ob1MJS7Wc9q6_qBmYRmbQVmW62hw&oe=69BF2F74"
+      }
+    },
+    {
+      "id": "120236129198890707",
+      "name": "AD 04",
+      "status": "PAUSED",
+      "effective_status": "PAUSED",
+      "adset_id": "120236128338900707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "1320114416011771",
+        "body": "Prepare essa delícia em casa: Pão artesanal, Molho de tomate rústico, Mussarela de búfala, Presunto parma, Molho pesto fresquinho.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/576087234_837665215314825_2009897093513693125_n.jpg?_nc_cat=103&ccb=1-7&oh=00_Afxug3kvRTjsH2ayhjuSgsCdFvXFrl-P4AYwnXnhSnqEfA&oe=69BF211F"
+      }
+    },
+    {
+      "id": "120236129009600707",
+      "name": "AD 01",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236128338900707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "1806147343340059",
+        "body": "A gente ama aquele docinho pós-almoço. E aqui na vitrine da Pacha Mama tem várias opções pra quem também ama dar uma pausa doce no dia!",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/576023418_4229348157385906_5728984610476013004_n.jpg?_nc_cat=110&ccb=1-7&oh=00_AfylqUglM39KDNJSg9km3h_skDEQWg1ymfa1P9mBS888Cw&oe=69BF1A55"
+      }
+    },
+    {
+      "id": "120236128338910707",
+      "name": "AD 02",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "adset_id": "120236128338900707",
+      "campaign_id": "120236128338890707",
+      "creative": {
+        "id": "1879752149606713",
+        "body": "Você merece um café com calma. Peça no site e receba em casa — o seu café da manhã pode começar agora.",
+        "thumbnail_url": "https://scontent.frec5-1.fna.fbcdn.net/v/t15.5256-10/576207553_1154637443406258_8122287239777157744_n.jpg?_nc_cat=107&ccb=1-7&oh=00_AfxSVLBFeQZqHxwY9yL9gwQ1MlOkCH6Htpy9kEKt-GH5Ng&oe=69BF280A"
+      }
+    }
+  ]
+}

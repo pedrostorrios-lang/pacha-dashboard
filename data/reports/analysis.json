@@ -1,0 +1,213 @@
+{
+  "generated_at": "2026-03-17",
+  "account": {
+    "id": "act_2809052852671332",
+    "name": "CA - PACHA MAMA",
+    "currency": "BRL",
+    "timezone": "America/Recife",
+    "business": "STOR FABRICA DE PAES LTDA"
+  },
+  "summary": {
+    "total_campaigns": 2,
+    "active_campaigns": 2,
+    "total_adsets": 5,
+    "active_adsets": 4,
+    "total_ads": 15,
+    "active_ads": 10
+  },
+  "campaigns": [
+    {
+      "id": "120236128338890707",
+      "name": "[V4]-[TESTE]-[VENDAS]-04/11",
+      "objective": "OUTCOME_SALES",
+      "status": "ACTIVE",
+      "metrics": {
+        "today": {"spend": 1.61, "impressions": 119, "reach": 78, "clicks": 0, "ctr": 0, "cpm": 13.53, "purchases": 0},
+        "last_3d": {"spend": 165.21, "impressions": 12581, "reach": 8182, "clicks": 266, "ctr": 2.11, "cpm": 13.13, "purchases": 6, "purchase_value": 494.82, "roas": 2.99},
+        "last_7d": {"spend": 424.36, "impressions": 32470, "reach": 14218, "clicks": 710, "ctr": 2.19, "cpm": 13.07, "purchases": 17, "purchase_value": 1395.70, "roas": 3.29},
+        "last_14d": {"spend": 864.08, "impressions": 70617, "reach": 21991, "clicks": 1493, "ctr": 2.11, "cpm": 12.24, "purchases": 36, "purchase_value": 3068.21, "roas": 3.55},
+        "last_30d": {"spend": 1731.04, "impressions": 150175, "reach": 33060, "clicks": 3187, "ctr": 2.12, "cpm": 11.53, "purchases": 72, "purchase_value": 6027.40, "roas": 3.48}
+      },
+      "status_assessment": "healthy",
+      "variations": {
+        "spend_3d_vs_7d": "+157%",
+        "ctr_trend": "stable",
+        "roas_trend": "improving"
+      },
+      "notes": "Campanha de vendas com ROAS de 3.48x nos últimos 30 dias. CTR acima do benchmark (>1.5%). CPM abaixo do benchmark (<R$15). Frequência de 4.54 nos últimos 30 dias indica possível fadiga de audiência."
+    },
+    {
+      "id": "120236556129020707",
+      "name": "[V4]-TOPO-CONHECIMENTO-DE-MARCA-12/11",
+      "objective": "OUTCOME_AWARENESS",
+      "status": "ACTIVE",
+      "metrics": {
+        "today": {"spend": 5.41, "impressions": 343, "reach": 204, "clicks": 2, "ctr": 0.58, "cpm": 15.77, "purchases": 0},
+        "last_3d": {"spend": 65.42, "impressions": 4448, "reach": 2470, "clicks": 47, "ctr": 1.06, "cpm": 14.71, "purchases": 0},
+        "last_7d": {"spend": 141.70, "impressions": 9500, "reach": 4490, "clicks": 93, "ctr": 0.98, "cpm": 14.92, "purchases": 0},
+        "last_14d": {"spend": 279.06, "impressions": 19217, "reach": 8057, "clicks": 151, "ctr": 0.79, "cpm": 14.52, "purchases": 0},
+        "last_30d": {"spend": 444.39, "impressions": 34697, "reach": 15780, "clicks": 305, "ctr": 0.88, "cpm": 12.81, "purchases": 0}
+      },
+      "status_assessment": "attention",
+      "variations": {
+        "ctr_trend": "declining",
+        "cpm_trend": "stable"
+      },
+      "notes": "Campanha de awareness com CPM dentro do benchmark. CTR abaixo do ideal para awareness (<1%). Frequência de 2.2 nos últimos 30 dias está controlada. Objetivo de reconhecimento sendo atingido com bom custo por visualização de vídeo (~R$0.02)."
+    }
+  ],
+  "adsets": [
+    {
+      "id": "120236128338900707",
+      "name": "00-6km-ABERTO",
+      "campaign_id": "120236128338890707",
+      "status": "ACTIVE",
+      "daily_budget": 45.00,
+      "metrics_7d": {"spend": 238.70, "impressions": 20046, "reach": 10647, "frequency": 1.88, "ctr": 2.15, "cpm": 11.91, "cpc": 0.55, "purchases": 10, "purchase_value": 819.22, "roas": 3.43},
+      "metrics_30d": {"spend": 979.42, "impressions": 90673, "reach": 26511, "frequency": 3.42, "ctr": 2.08, "cpm": 10.80, "cpc": 0.52, "purchases": 35, "purchase_value": 2648.46, "roas": 2.70},
+      "recommendation": "scale",
+      "alerts": ["Frequência 30d: 3.42 - próximo do limite. Monitorar fadiga."],
+      "reason": "ROAS consistente acima de 3x. CTR excelente. Melhor CPM do conjunto. Audiência aberta funciona bem para prospecção."
+    },
+    {
+      "id": "120236564214570707",
+      "name": "01-6km-ENG",
+      "campaign_id": "120236128338890707",
+      "status": "ACTIVE",
+      "daily_budget": 25.00,
+      "metrics_7d": {"spend": 185.66, "impressions": 12424, "reach": 7131, "frequency": 1.74, "ctr": 2.25, "cpm": 14.94, "cpc": 0.67, "purchases": 7, "purchase_value": 576.48, "roas": 3.10},
+      "metrics_30d": {"spend": 751.62, "impressions": 59502, "reach": 19707, "frequency": 3.02, "ctr": 2.19, "cpm": 12.63, "cpc": 0.58, "purchases": 37, "purchase_value": 3378.94, "roas": 4.50},
+      "recommendation": "scale",
+      "alerts": [],
+      "reason": "Maior ROAS do grupo (4.5x em 30d). CTR alto. Audiência engajada converte bem. Considerar aumentar orçamento."
+    },
+    {
+      "id": "120236556129030707",
+      "name": "01 - PRESENCIAL - EXCLUSÃO - ENG - 1km",
+      "campaign_id": "120236556129020707",
+      "status": "ACTIVE",
+      "daily_budget": 10.00,
+      "metrics_7d": {"spend": 70.89, "impressions": 4070, "reach": 1432, "frequency": 2.84, "ctr": 1.50, "cpm": 17.42, "cpc": 1.16},
+      "metrics_30d": {"spend": 222.70, "impressions": 13692, "reach": 4204, "frequency": 3.26, "ctr": 1.28, "cpm": 16.26, "cpc": 1.27},
+      "recommendation": "maintain",
+      "alerts": ["CPM elevado: R$17.42 (acima do benchmark de R$15)", "Frequência 30d: 3.26 - moderada"],
+      "reason": "Campanha de awareness presencial com raio de 1km. Alcance limitado por definição. Frequência alta para audiência pequena. Considerar expandir raio ou renovar criativos."
+    },
+    {
+      "id": "120238053669670707",
+      "name": "02 - PRESENCIAL - EXCLUSÃO - ENG- orla",
+      "campaign_id": "120236556129020707",
+      "status": "ACTIVE",
+      "daily_budget": 10.00,
+      "metrics_7d": {"spend": 70.81, "impressions": 5430, "reach": 3078, "frequency": 1.76, "ctr": 0.59, "cpm": 13.04, "cpc": 2.21},
+      "metrics_30d": {"spend": 221.69, "impressions": 21005, "reach": 11498, "frequency": 1.83, "ctr": 0.62, "cpm": 10.55, "cpc": 1.71},
+      "recommendation": "test",
+      "alerts": ["CTR baixo: 0.59% (abaixo do benchmark de 1.5%)", "CPC alto: R$2.21"],
+      "reason": "CTR muito baixo indica criativo pouco relevante para a audiência da orla. Testar novos criativos com mensagem mais localizada."
+    }
+  ],
+  "creatives": [
+    {
+      "id": "1186515303341719",
+      "ad_id": "120236129015620707",
+      "ad_name": "AD 03 - Pão Italiano",
+      "body_preview": "Crocância por fora, muitoooooooo recheio por dentro! Pão italiano artesanal recheado com parmesão e gorgonzola.",
+      "metrics_7d": {"impressions": 17635, "ctr": 2.17, "cpc": 0.56, "spend": 212.92, "purchases": 9},
+      "metrics_30d": {"impressions": 75698, "ctr": 1.98, "cpc": 0.54, "spend": 811.96, "purchases": 26},
+      "ctr_rank": 1,
+      "fatigue_status": "moderate",
+      "recommendation": "maintain",
+      "note": "Melhor criativo em volume e conversões. CTR ligeiramente decrescente indica início de fadiga. Considerar renovação em 2 semanas."
+    },
+    {
+      "id": "26031177719855969",
+      "ad_id": "120239782818340707",
+      "ad_name": "AD 06 - Cardápio de Verão",
+      "body_preview": "O verão pede comida leve, saborosa e feita com cuidado. Nosso cardápio de verão foi pensado pra quem quer comer bem.",
+      "metrics_7d": {"impressions": 8952, "ctr": 2.20, "cpc": 0.70, "spend": 137.90, "purchases": 4},
+      "metrics_30d": {"impressions": 37502, "ctr": 2.245, "cpc": 0.65, "spend": 542.33, "purchases": 18},
+      "ctr_rank": 2,
+      "fatigue_status": "fresh",
+      "recommendation": "scale",
+      "note": "CTR acima da média e crescente. Criativo recente com bom desempenho. Aumentar investimento."
+    },
+    {
+      "id": "1154048786403363",
+      "ad_id": "120236556129010707",
+      "ad_name": "AD 01 - Refúgio na cidade (video)",
+      "body_preview": "Quem passa na frente sente o cheiro e entende: aqui o tempo corre diferente. A Pacha Mama é um respiro no meio da cidade.",
+      "metrics_7d": {"impressions": 3993, "ctr": 1.48, "cpc": 1.18, "spend": 69.73},
+      "ctr_rank": 3,
+      "fatigue_status": "moderate",
+      "recommendation": "maintain",
+      "note": "Bom criativo para awareness. CTR razoável. Usado em múltiplos conjuntos de anúncios."
+    },
+    {
+      "id": "763393256242524",
+      "ad_id": "120239424085700707",
+      "ad_name": "AD 05 - Pizza de Fermentação Natural",
+      "body_preview": "Pizza de verdade em 15 minutos. Massa de fermentação natural da pacha mama, pesto artesanal.",
+      "metrics_7d": {"impressions": 1227, "ctr": 2.85, "cpc": 0.68, "spend": 23.68, "purchases": 2},
+      "metrics_30d": {"impressions": 5200, "ctr": 2.21, "cpc": 0.68, "spend": 78.0, "purchases": 9},
+      "ctr_rank": 4,
+      "fatigue_status": "fresh",
+      "recommendation": "scale",
+      "note": "CTR mais alto dentre todos os criativos ativos (2.85%). Criativo recente e promissor. Escalar urgente."
+    },
+    {
+      "id": "770884952687832",
+      "ad_id": "120236564214590707",
+      "ad_name": "AD 01 - Docinhos pós-almoço",
+      "body_preview": "A gente ama aquele docinho pós-almoço. E aqui na vitrine da Pacha Mama tem várias opções.",
+      "metrics_7d": {"impressions": 1702, "ctr": 2.12, "cpc": 0.52, "spend": 18.71, "purchases": 1},
+      "metrics_30d": {"impressions": 8500, "ctr": 2.176, "cpc": 0.53, "spend": 98.05, "purchases": 8},
+      "ctr_rank": 5,
+      "fatigue_status": "fresh",
+      "recommendation": "maintain",
+      "note": "Bom CTR e CPC. Criativo de engajamento com boa performance relativa ao investimento."
+    },
+    {
+      "id": "1879752149606713",
+      "ad_id": "120236128338910707",
+      "ad_name": "AD 02 - Café com calma",
+      "body_preview": "Você merece um café com calma. Peça no site e receba em casa — o seu café da manhã pode começar agora.",
+      "metrics_7d": {"impressions": 716, "ctr": 3.07, "cpc": 0.40, "spend": 8.7},
+      "metrics_30d": {"impressions": 9775, "ctr": 2.79, "cpc": 0.39, "spend": 106.96, "purchases": 5},
+      "ctr_rank": 6,
+      "fatigue_status": "fresh",
+      "recommendation": "scale",
+      "note": "CTR excepcional (3.07% na semana, 2.79% em 30d) e CPC mais baixo de todos (R$0.39). Escalar urgente."
+    }
+  ],
+  "general_recommendations": [
+    {
+      "priority": 1,
+      "action": "Escalar AD 02 (Café com calma) e AD 05 (Pizza)",
+      "rationale": "CTR excepcionais (3.07% e 2.85%) com CPC mais baixos. Aumentar orçamento do conjunto 01-6km-ENG em 30-50%.",
+      "expected_impact": "Redução de CPA e aumento de conversões sem deteriorar CPM",
+      "urgency": "alta"
+    },
+    {
+      "priority": 2,
+      "action": "Renovar criativos da campanha TOPO-CONHECIMENTO-DE-MARCA",
+      "rationale": "CTR da campanha de awareness abaixo de 1%. Criativos na adset 02-PRESENCIAL-orla com CTR de apenas 0.59%. Testar novos formatos.",
+      "expected_impact": "Melhoria de CTR para acima de 1.5% e redução de CPM",
+      "urgency": "média"
+    },
+    {
+      "priority": 3,
+      "action": "Monitorar frequência da campanha de vendas",
+      "rationale": "Frequência de 4.54 em 30 dias na campanha [VENDAS] está acima do ideal (<3). Expandir audiência ou criar exclusões para usuários que já compraram.",
+      "expected_impact": "Prevenção de fadiga e manutenção do CTR atual",
+      "urgency": "média"
+    }
+  ],
+  "benchmarks": {
+    "sector": "food_bakery",
+    "good_ctr": 1.5,
+    "good_cpc": 2.0,
+    "good_cpm": 15.0,
+    "good_frequency": 3.0,
+    "good_roas": 3.0
+  }
+}

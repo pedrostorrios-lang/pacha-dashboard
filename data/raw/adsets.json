@@ -1,0 +1,59 @@
+{
+  "data": [
+    {
+      "id": "120238053669670707",
+      "name": "02 - PRESENCIAL - EXCLUSÃO - ENG- orla",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "campaign_id": "120236556129020707",
+      "daily_budget": "1000",
+      "optimization_goal": "THRUPLAY",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "start_time": "2025-12-15T14:33:35+0000"
+    },
+    {
+      "id": "120236556129030707",
+      "name": "01 - PRESENCIAL - EXCLUSÃO - ENG - 1km",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "campaign_id": "120236556129020707",
+      "daily_budget": "1000",
+      "optimization_goal": "THRUPLAY",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "start_time": "2025-11-12T23:33:24+0000"
+    },
+    {
+      "id": "120237989812640707",
+      "name": "01-6km-ENG +LAL—CARDÁPIO DE NATAL",
+      "status": "PAUSED",
+      "effective_status": "PAUSED",
+      "campaign_id": "120236128338890707",
+      "daily_budget": "3700",
+      "optimization_goal": "OFFSITE_CONVERSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "start_time": "2025-12-13T18:00:37+0000"
+    },
+    {
+      "id": "120236564214570707",
+      "name": "01-6km-ENG",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "campaign_id": "120236128338890707",
+      "daily_budget": "2500",
+      "optimization_goal": "OFFSITE_CONVERSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "start_time": "2025-11-12T23:40:07+0000"
+    },
+    {
+      "id": "120236128338900707",
+      "name": "00-6km-ABERTO",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "campaign_id": "120236128338890707",
+      "daily_budget": "4500",
+      "optimization_goal": "OFFSITE_CONVERSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "start_time": "2025-11-04T11:48:59+0000"
+    }
+  ]
+}

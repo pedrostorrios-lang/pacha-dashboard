@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "id": "120236556129020707",
+      "name": "[V4]-TOPO-CONHECIMENTO-DE-MARCA-12/11",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_AWARENESS",
+      "start_time": "2025-11-12T23:33:24+0000",
+      "budget_remaining": "0"
+    },
+    {
+      "id": "120236128338890707",
+      "name": "[V4]-[TESTE]-[VENDAS]-04/11",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "start_time": "2025-11-04T11:48:59+0000",
+      "budget_remaining": "6853"
+    }
+  ]
+}
